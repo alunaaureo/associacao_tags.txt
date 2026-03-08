@@ -1,0 +1,18 @@
+Associação de Tags HTML por Área
+Número	Tag HTML	Descrição
+1	<header>	Cabeçalho da página (contém logo e menus superiores).
+2	<main>	Conteúdo principal da página.
+3	<nav>	Área de navegação (links do menu).
+4	<img>	Imagem (fotografia da estudante).
+5	<h1>	Título principal da seção ou página.
+6	<h3>	Título secundário (dentro dos cards de benefícios).
+7	<p>	Parágrafo de texto informativo.
+8	<a>	Link (âncora) para a Política de Privacidade.
+9	<aside>	Conteúdo lateral ou seção de destaque ("Ainda não é aluno?").
+10	<ul>	Lista não ordenada (agrupamento dos cursos).
+11	<li>	Item de uma lista (um curso específico).
+12	<form>	Container do formulário de captura.
+13	<label>	Rótulo/etiqueta de um campo (ex: "Nome*").
+14	<input>	Campo de entrada de dados (onde se digita o email).
+15	<select>	Menu de seleção (dropdown para escolher o Estado).
+16	<button>	Botão de ação para enviar os dados.
